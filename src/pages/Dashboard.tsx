@@ -1,5 +1,14 @@
 import { Link } from 'react-router-dom';
-import { Search, TrendingUp, Lightbulb, BarChart3, ArrowRight, Pencil } from 'lucide-react';
+import {
+  Search,
+  TrendingUp,
+  Lightbulb,
+  ArrowRight,
+  Pencil,
+  Users,
+  LayoutTemplate,
+  Rocket,
+} from 'lucide-react';
 import { sampleProduct } from '../data/mockData';
 
 export default function Dashboard() {
@@ -45,7 +54,7 @@ export default function Dashboard() {
           icon={<Search className="w-5 h-5" />}
           iconBg="bg-blue-50 text-blue-600"
           title="Competitor Insight"
-          text="35% of BrieflyAI's users are students – target university communities to reach a ready-made audience."
+          text="35% of BrieflyAI's users are students -- target university communities to reach a ready-made audience."
           link="/competitors"
           delay="animate-fade-in-delay-1"
         />
@@ -61,21 +70,63 @@ export default function Dashboard() {
           icon={<Lightbulb className="w-5 h-5" />}
           iconBg="bg-emerald-50 text-emerald-600"
           title="Usage Surprise"
-          text="Users are summarizing podcast transcripts! A use case you never promoted – until now."
+          text="Users are summarizing podcast transcripts! A use case you never promoted -- until now."
           link="/usage"
           delay="animate-fade-in-delay-3"
         />
       </div>
 
+      {/* Marketing workflow */}
+      <div className="animate-fade-in-delay-2">
+        <h3 className="font-semibold text-text-primary mb-4">Your Marketing Workflow</h3>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <WorkflowStep
+            step={1}
+            title="Research"
+            description="Understand your competitors and audience"
+            links={[
+              { label: 'Competitors', to: '/competitors' },
+              { label: 'Audience', to: '/audience' },
+              { label: 'Trends', to: '/trends' },
+            ]}
+          />
+          <WorkflowStep
+            step={2}
+            title="Create"
+            description="Generate copy and content for every channel"
+            links={[
+              { label: 'Ideas', to: '/ideas' },
+              { label: 'Landing Page', to: '/landing' },
+              { label: 'Usage Insights', to: '/usage' },
+            ]}
+          />
+          <WorkflowStep
+            step={3}
+            title="Ship"
+            description="Plan your launch and track progress"
+            links={[
+              { label: 'Plan', to: '/plan' },
+              { label: 'Launch', to: '/launch' },
+            ]}
+          />
+        </div>
+      </div>
+
       {/* Quick actions */}
       <div className="bg-white rounded-xl border border-border p-6 animate-fade-in-delay-3">
         <h3 className="font-semibold text-text-primary mb-4">Quick Actions</h3>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
           <QuickAction
             icon={<Search className="w-4 h-4" />}
             label="Analyze a competitor"
             description="See where their audience hangs out"
             to="/competitors"
+          />
+          <QuickAction
+            icon={<Users className="w-4 h-4" />}
+            label="Find your audience"
+            description="Discover target personas and channels"
+            to="/audience"
           />
           <QuickAction
             icon={<TrendingUp className="w-4 h-4" />}
@@ -84,16 +135,22 @@ export default function Dashboard() {
             to="/trends"
           />
           <QuickAction
-            icon={<BarChart3 className="w-4 h-4" />}
-            label="Explore your usage data"
-            description="Find hidden marketing gold"
-            to="/usage"
-          />
-          <QuickAction
             icon={<Lightbulb className="w-4 h-4" />}
             label="Generate marketing ideas"
             description="Get tailored content drafts"
             to="/ideas"
+          />
+          <QuickAction
+            icon={<LayoutTemplate className="w-4 h-4" />}
+            label="Write landing page copy"
+            description="Hero, features, CTA, and more"
+            to="/landing"
+          />
+          <QuickAction
+            icon={<Rocket className="w-4 h-4" />}
+            label="Launch checklist"
+            description="Step-by-step guide to shipping"
+            to="/launch"
           />
         </div>
       </div>
@@ -104,6 +161,43 @@ export default function Dashboard() {
           <span className="font-semibold">Remember:</span> Marketing is just telling people how your product helps.
           We'll help you find the right people and the right words.
         </p>
+      </div>
+    </div>
+  );
+}
+
+function WorkflowStep({
+  step,
+  title,
+  description,
+  links,
+}: {
+  step: number;
+  title: string;
+  description: string;
+  links: { label: string; to: string }[];
+}) {
+  return (
+    <div className="bg-white rounded-xl border border-border p-5">
+      <div className="flex items-center gap-3 mb-3">
+        <div className="w-8 h-8 rounded-full bg-brand-500 text-white flex items-center justify-center text-sm font-bold shrink-0">
+          {step}
+        </div>
+        <div>
+          <h4 className="font-semibold text-sm text-text-primary">{title}</h4>
+          <p className="text-xs text-text-muted">{description}</p>
+        </div>
+      </div>
+      <div className="flex flex-wrap gap-1.5">
+        {links.map((link) => (
+          <Link
+            key={link.to}
+            to={link.to}
+            className="px-2.5 py-1 text-xs font-medium text-brand-600 bg-brand-50 rounded-full hover:bg-brand-100 transition-colors"
+          >
+            {link.label}
+          </Link>
+        ))}
       </div>
     </div>
   );

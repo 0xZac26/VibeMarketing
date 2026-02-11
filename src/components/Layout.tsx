@@ -7,15 +7,20 @@ import {
   Lightbulb,
   Calendar,
   Rocket,
+  LayoutTemplate,
+  Users,
 } from 'lucide-react';
 
 const navItems = [
   { to: '/', icon: LayoutDashboard, label: 'Dashboard' },
   { to: '/competitors', icon: Search, label: 'Competitors' },
+  { to: '/audience', icon: Users, label: 'Audience' },
   { to: '/trends', icon: TrendingUp, label: 'Trends' },
   { to: '/usage', icon: BarChart3, label: 'Usage' },
   { to: '/ideas', icon: Lightbulb, label: 'Ideas' },
+  { to: '/landing', icon: LayoutTemplate, label: 'Landing Page' },
   { to: '/plan', icon: Calendar, label: 'Plan' },
+  { to: '/launch', icon: Rocket, label: 'Launch' },
 ];
 
 export default function Layout() {
@@ -34,7 +39,7 @@ export default function Layout() {
             </div>
           </div>
         </div>
-        <nav className="flex-1 p-4 space-y-1">
+        <nav className="flex-1 p-4 space-y-1 overflow-y-auto">
           {navItems.map(({ to, icon: Icon, label }) => (
             <NavLink
               key={to}

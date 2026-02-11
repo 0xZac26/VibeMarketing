@@ -53,3 +53,30 @@ export interface PlanItem {
   content: string;
   status: 'planned' | 'posted' | 'done';
 }
+
+export interface LandingSection {
+  id: string;
+  type: 'hero' | 'features' | 'social-proof' | 'cta' | 'faq' | 'how-it-works';
+  title: string;
+  content: string[];
+}
+
+export interface AudiencePersona {
+  id: string;
+  name: string;
+  emoji: string;
+  description: string;
+  painPoints: string[];
+  channels: { name: string; strategy: string }[];
+  messagingAngle: string;
+  demographics: string;
+}
+
+export interface LaunchTask {
+  id: string;
+  phase: 'pre-launch' | 'launch-day' | 'post-launch';
+  task: string;
+  detail: string;
+  completed: boolean;
+  priority: 'high' | 'medium' | 'low';
+}
