@@ -1,0 +1,20 @@
+{
+  "id": "q006",
+  "type": "pairwise",
+  "dimension": "realism",
+  "prompt": "Which feels more appealing to you?",
+  "options": [
+    {
+      "id": "a",
+      "label": "Option A",
+      "file": "a.svg",
+      "tags": ["documentary", "raw", "candid", "photorealistic", "grainy", "analog"]
+    },
+    {
+      "id": "b",
+      "label": "Option B",
+      "file": "b.svg",
+      "tags": ["stylized", "illustrated", "abstract", "painterly"]
+    }
+  ]
+}

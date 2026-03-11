@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="coolSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0A1628" />
+      <stop offset="50%" stop-color="#0D3B6E" />
+      <stop offset="100%" stop-color="#1A6EA8" />
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="35%" r="30%">
+      <stop offset="0%" stop-color="#E8F4FF" />
+      <stop offset="50%" stop-color="#A8D4F0" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#1A6EA8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="coolGround" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D3B6E" />
+      <stop offset="100%" stop-color="#061020" />
+    </linearGradient>
+  </defs>
+
+  <!-- Cool night sky -->
+  <rect width="400" height="210" fill="url(#coolSky)" />
+
+  <!-- Moon glow -->
+  <ellipse cx="200" cy="90" rx="130" ry="90" fill="url(#moonGlow)" />
+
+  <!-- Ground -->
+  <rect x="0" y="210" width="400" height="90" fill="url(#coolGround)" />
+
+  <!-- Moon -->
+  <circle cx="200" cy="90" r="38" fill="#D8EEFF" />
+  <circle cx="218" cy="78" r="34" fill="#0D3B6E" />
+
+  <!-- Stars -->
+  <circle cx="60" cy="35" r="1.5" fill="#C0D8F0" />
+  <circle cx="120" cy="20" r="1" fill="#C0D8F0" />
+  <circle cx="180" cy="12" r="1.5" fill="#C0D8F0" />
+  <circle cx="300" cy="25" r="1" fill="#C0D8F0" />
+  <circle cx="350" cy="45" r="1.5" fill="#C0D8F0" />
+  <circle cx="80" cy="70" r="1" fill="#C0D8F0" />
+  <circle cx="340" cy="80" r="1" fill="#C0D8F0" />
+  <circle cx="40" cy="110" r="1.5" fill="#C0D8F0" />
+  <circle cx="370" cy="130" r="1" fill="#C0D8F0" />
+
+  <!-- Cool horizon reflection -->
+  <ellipse cx="200" cy="210" rx="200" ry="20" fill="#1A6EA8" fill-opacity="0.4" />
+
+  <!-- Text label -->
+  <text x="200" y="268" font-family="Arial, sans-serif" font-size="13" fill="#7AB8E0" text-anchor="middle" letter-spacing="3">COOL &amp; BLUE</text>
+</svg>

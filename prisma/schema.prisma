@@ -1,0 +1,90 @@
+// Aesthetic Agent - Prisma Schema
+// Local SQLite for development
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  name      String?
+  sessionId String?  @unique
+  createdAt DateTime @default(now())
+
+  responses          QuizResponse[]
+  profiles           AestheticProfile[]
+  generationRequests GenerationRequest[]
+}
+
+model QuizQuestion {
+  id         String   @id @default(cuid())
+  sourcePath String   @unique // relative path to question folder
+  questionId String   @unique // e.g. "q001" from metadata
+  metadata   String   // JSON blob of full metadata
+  dimension  String   // extracted from metadata for easy querying
+  isValid    Boolean  @default(true)
+  createdAt  DateTime @default(now())
+
+  responses QuizResponse[]
+}
+
+model QuizResponse {
+  id               String   @id @default(cuid())
+  userId           String
+  questionId       String
+  selectedOptionId String   // e.g. "a" or "b"
+  responseData     String   // JSON with full response context
+  createdAt        DateTime @default(now())
+
+  user     User         @relation(fields: [userId], references: [id])
+  question QuizQuestion @relation(fields: [questionId], references: [id])
+}
+
+model AestheticProfile {
+  id             String   @id @default(cuid())
+  userId         String
+  version        Int      @default(1)
+  tagScores      String   // JSON: { tag: score }
+  dimensions     String   // JSON: { dimensionName: score }
+  summary        String   // Human-readable summary text
+  positivePrompt String   // Generation-ready positive prompt
+  negativePrompt String   // Generation-ready negative prompt
+  rawContext     String   // JSON: full inference input/output for debugging
+  topTags        String   // JSON: string[]
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  user               User                @relation(fields: [userId], references: [id])
+  generationRequests GenerationRequest[]
+}
+
+model GenerationRequest {
+  id          String   @id @default(cuid())
+  userId      String
+  profileId   String
+  userPrompt  String
+  mode        String   // "image" | "video" | "concept" | "prompt_only"
+  parameters  String   // JSON: optional generation params
+  createdAt   DateTime @default(now())
+
+  user    User             @relation(fields: [userId], references: [id])
+  profile AestheticProfile @relation(fields: [profileId], references: [id])
+  results GenerationResult[]
+}
+
+model GenerationResult {
+  id                  String   @id @default(cuid())
+  generationRequestId String
+  finalPrompt         String
+  negativePrompt      String
+  styleSummary        String
+  outputData          String   // JSON: provider response or prompt-only output
+  createdAt           DateTime @default(now())
+
+  request GenerationRequest @relation(fields: [generationRequestId], references: [id])
+}

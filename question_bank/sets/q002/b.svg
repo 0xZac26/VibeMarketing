@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="vividBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF2D78" />
+      <stop offset="50%" stop-color="#FF8C00" />
+      <stop offset="100%" stop-color="#FFD700" />
+    </linearGradient>
+  </defs>
+
+  <!-- Vivid background gradient -->
+  <rect width="400" height="300" fill="url(#vividBg)" />
+
+  <!-- Bold saturated color blocks -->
+  <rect x="20" y="30" width="110" height="110" fill="#FF1744" rx="6" />
+  <rect x="145" y="30" width="110" height="110" fill="#2979FF" rx="6" />
+  <rect x="270" y="30" width="110" height="110" fill="#00E676" rx="6" />
+
+  <rect x="20" y="155" width="110" height="80" fill="#FFEA00" rx="6" />
+  <rect x="145" y="155" width="110" height="80" fill="#D500F9" rx="6" />
+  <rect x="270" y="155" width="110" height="80" fill="#FF6D00" rx="6" />
+
+  <!-- Bold accent strokes -->
+  <rect x="0" y="0" width="400" height="6" fill="#FF1744" />
+  <rect x="0" y="294" width="400" height="6" fill="#FFEA00" />
+
+  <!-- Text label -->
+  <text x="200" y="272" font-family="Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle" letter-spacing="3" font-weight="bold">VIVID COLORS</text>
+</svg>

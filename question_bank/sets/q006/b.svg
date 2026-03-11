@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="illustBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0E8FF" />
+      <stop offset="100%" stop-color="#C8E8FF" />
+    </linearGradient>
+    <linearGradient id="mountainGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#6D28D9" />
+    </linearGradient>
+    <linearGradient id="mountain2Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A78BFA" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="sunGrad" cx="50%" cy="50%" r="50%" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Clean illustrated background sky -->
+  <rect width="400" height="300" fill="url(#illustBg)" />
+
+  <!-- Geometric sun — flat design -->
+  <circle cx="200" cy="90" r="48" fill="url(#sunGrad)" />
+  <!-- Sun cut rings — stylized -->
+  <circle cx="200" cy="90" r="40" fill="none" stroke="#FBBF24" stroke-width="3" stroke-opacity="0.4" />
+  <circle cx="200" cy="90" r="30" fill="none" stroke="#FDE68A" stroke-width="2" stroke-opacity="0.5" />
+
+  <!-- Stylized flat mountains — back layer -->
+  <polygon points="0,220 100,100 200,180 300,80 400,160 400,300 0,300" fill="url(#mountain2Grad)" />
+
+  <!-- Stylized flat mountains — front layer -->
+  <polygon points="0,270 80,170 160,230 240,140 320,200 400,160 400,300 0,300" fill="url(#mountainGrad)" />
+
+  <!-- Ground fill -->
+  <rect x="0" y="265" width="400" height="35" fill="#5B21B6" />
+
+  <!-- Clean geometric trees — perfect triangles -->
+  <polygon points="60,240 80,190 100,240" fill="#4C1D95" />
+  <polygon points="72,240 80,205 88,240" fill="#3B0764" />
+  <rect x="77" y="240" width="6" height="18" fill="#3B0764" />
+
+  <polygon points="300,250 325,195 350,250" fill="#4C1D95" />
+  <polygon points="312,250 325,210 338,250" fill="#3B0764" />
+  <rect x="322" y="250" width="6" height="20" fill="#3B0764" />
+
+  <!-- Stars / dots — clean geometric -->
+  <circle cx="50" cy="30" r="3" fill="#FBBF24" />
+  <circle cx="100" cy="15" r="2" fill="#FBBF24" fill-opacity="0.7" />
+  <circle cx="310" cy="22" r="3" fill="#FBBF24" />
+  <circle cx="360" cy="10" r="2" fill="#FBBF24" fill-opacity="0.7" />
+  <circle cx="140" cy="40" r="1.5" fill="#E0D4FF" />
+  <circle cx="270" cy="35" r="1.5" fill="#E0D4FF" />
+
+  <!-- Text label -->
+  <text x="200" y="288" font-family="Arial, sans-serif" font-size="12" fill="#7C3AED" text-anchor="middle" letter-spacing="4" font-weight="bold">STYLIZED</text>
+</svg>

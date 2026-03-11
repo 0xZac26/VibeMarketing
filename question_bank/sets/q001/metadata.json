@@ -1,0 +1,20 @@
+{
+  "id": "q001",
+  "type": "pairwise",
+  "dimension": "lighting",
+  "prompt": "Which feels more appealing to you?",
+  "options": [
+    {
+      "id": "a",
+      "label": "Option A",
+      "file": "a.svg",
+      "tags": ["soft_light", "diffused", "natural_light", "low_contrast", "editorial", "warm"]
+    },
+    {
+      "id": "b",
+      "label": "Option B",
+      "file": "b.svg",
+      "tags": ["hard_flash", "high_contrast", "commercial", "sharp", "cold_tones"]
+    }
+  ]
+}
