@@ -1,0 +1,20 @@
+{
+  "id": "q003",
+  "type": "pairwise",
+  "dimension": "minimalism",
+  "prompt": "Which feels more appealing to you?",
+  "options": [
+    {
+      "id": "a",
+      "label": "Option A",
+      "file": "a.svg",
+      "tags": ["minimal", "clean", "negative_space", "simple", "sparse"]
+    },
+    {
+      "id": "b",
+      "label": "Option B",
+      "file": "b.svg",
+      "tags": ["rich", "maximalist", "textured", "busy", "ornate"]
+    }
+  ]
+}

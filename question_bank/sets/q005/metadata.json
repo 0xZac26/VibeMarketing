@@ -1,0 +1,20 @@
+{
+  "id": "q005",
+  "type": "pairwise",
+  "dimension": "cinematic",
+  "prompt": "Which feels more appealing to you?",
+  "options": [
+    {
+      "id": "a",
+      "label": "Option A",
+      "file": "a.svg",
+      "tags": ["cinematic", "editorial", "moody", "film", "narrative", "film_grain"]
+    },
+    {
+      "id": "b",
+      "label": "Option B",
+      "file": "b.svg",
+      "tags": ["commercial", "studio", "clean", "product", "polished"]
+    }
+  ]
+}

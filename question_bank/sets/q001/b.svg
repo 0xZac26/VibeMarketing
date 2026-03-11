@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="starkBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E0E0E0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Stark white background -->
+  <rect width="400" height="300" fill="url(#starkBg)" />
+
+  <!-- Hard black geometric shadow — sharp, no blur -->
+  <polygon points="200,40 340,240 60,240" fill="#0A0A0A" />
+
+  <!-- Hard cut highlight -->
+  <polygon points="200,40 340,240 200,240" fill="#FFFFFF" />
+
+  <!-- Strong horizontal dividing line -->
+  <rect x="0" y="240" width="400" height="60" fill="#111111" />
+
+  <!-- Sharp vertical accent line -->
+  <rect x="198" y="0" width="4" height="240" fill="#000000" fill-opacity="0.8" />
+
+  <!-- Top-left hard corner block -->
+  <rect x="0" y="0" width="60" height="60" fill="#000000" />
+
+  <!-- Bottom-right hard corner block -->
+  <rect x="340" y="190" width="60" height="50" fill="#111111" fill-opacity="0.8" />
+
+  <!-- Flash circle — suggests direct flash/strobe -->
+  <circle cx="200" cy="40" r="18" fill="#FFFFFF" stroke="#000000" stroke-width="3" />
+  <circle cx="200" cy="40" r="8" fill="#000000" />
+
+  <!-- Text label -->
+  <text x="200" y="275" font-family="Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle" letter-spacing="4" font-weight="bold">HARD FLASH</text>
+</svg>

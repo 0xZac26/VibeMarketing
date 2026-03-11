@@ -1,0 +1,20 @@
+{
+  "id": "q004",
+  "type": "pairwise",
+  "dimension": "warmth",
+  "prompt": "Which feels more appealing to you?",
+  "options": [
+    {
+      "id": "a",
+      "label": "Option A",
+      "file": "a.svg",
+      "tags": ["warm", "golden", "amber", "warm_tones", "cozy"]
+    },
+    {
+      "id": "b",
+      "label": "Option B",
+      "file": "b.svg",
+      "tags": ["cool", "cold_tones", "blue_tones", "modern"]
+    }
+  ]
+}

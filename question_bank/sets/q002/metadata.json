@@ -1,0 +1,20 @@
+{
+  "id": "q002",
+  "type": "pairwise",
+  "dimension": "saturation",
+  "prompt": "Which feels more appealing to you?",
+  "options": [
+    {
+      "id": "a",
+      "label": "Option A",
+      "file": "a.svg",
+      "tags": ["desaturated", "muted", "neutral_tones", "minimal", "editorial"]
+    },
+    {
+      "id": "b",
+      "label": "Option B",
+      "file": "b.svg",
+      "tags": ["vivid", "saturated", "bold_color", "high_saturation", "commercial"]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Clean white background — lots of negative space -->
+  <rect width="400" height="300" fill="#F8F8F6" />
+
+  <!-- Single minimal circle element — centered -->
+  <circle cx="200" cy="138" r="38" fill="none" stroke="#2A2A2A" stroke-width="1.5" />
+
+  <!-- Tiny centered dot -->
+  <circle cx="200" cy="138" r="3" fill="#2A2A2A" />
+
+  <!-- Single thin horizontal rule -->
+  <line x1="160" y1="195" x2="240" y2="195" stroke="#BBBBBB" stroke-width="0.8" />
+
+  <!-- Text label — small, restrained -->
+  <text x="200" y="270" font-family="Georgia, serif" font-size="11" fill="#888888" text-anchor="middle" letter-spacing="5">MINIMAL</text>
+</svg>
